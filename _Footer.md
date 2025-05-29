@@ -1,1 +1,1 @@
-![mini portafolio](plumshubparall.github.io/alejandr/)
+                                      ![mini   portafolio]   (plumshubparall.github.io/alejandr/)
